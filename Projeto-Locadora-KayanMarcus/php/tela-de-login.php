@@ -14,18 +14,21 @@
 </head>
 
 <body>
+    <div class="btn-voltar"><a href=" ../index.php">Voltar</a></div>
     <div class="login-container">
-        <h1>Login</h1>
-        <input type="text" placeholder="Nome">
-        <br>
-        <br>
-        <input type="password" placeholder="Senha">
-        <br>
-        <br>
-        <button>Enviar</button>
-        <br>
-        <br>
-        <a href="tela-de-cadastro.php">Não tem uma conta? Crie uma aqui!</a>
+        <form action="testLogin.php" method="POST">
+            <h1>Login</h1>
+            <input type="text" name="email" placeholder="Email">
+            <br>
+            <br>
+            <input type="password" name="senha" placeholder="Senha">
+            <br>
+            <br>
+            <input class="inputSubmit" type="submit" name="submit" VALUE="Enviar">
+            <br>
+            <br>
+            <a href="tela-de-cadastro.php">Não tem uma conta? Crie uma aqui!</a>
+        </form>
     </div>
 </body>
 

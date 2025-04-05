@@ -30,7 +30,7 @@
             <div class="content">
                 <h1>Bem vindo a LOVETEC</h1>
                 <p>A sua locadora de veículos preferida.</p>
-                <a href="#" class="btn">Entrar</a>
+                <a href="php/tela-de-login.php" class="btn">Entrar</a>
             </div>
         </div>
     </section>

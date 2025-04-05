@@ -1,5 +1,35 @@
+<?php 
+
+    if(isset($_POST['submit']))
+    {
+    //     print_r($_POST['nome']);
+    //     print_r('<br>');
+    //     print_r($_POST['email']);
+    //     print_r('<br>');
+    //     print_r($_POST['senha']);
+    //     print_r('<br>');
+    //     print_r($_POST['telefone']);
+    //     print_r('<br>');
+    //     print_r($_POST['cidade']);
+    //     print_r('<br>');
+    //     print_r($_POST['data_nascimento']);
+    
+
+    include_once('config.php');
+
+    $nome = $_POST['nome'];
+    $email = $_POST['email'];
+    $senha = $_POST['senha'];
+    $telefone = $_POST['telefone'];
+    $cidade = $_POST['cidade'];
+    $data_nascimento = $_POST['data_nascimento'];
+
+    $result = mysqli_query($conexao, "INSERT INTO usuarios(nome,email,senha,telefone,cidade,data_nascimento) VALUES ('$nome', '$email', $senha, '$telefone', '$cidade', '$data_nascimento')");
+    header('Location: tela-de-login.php');
+    }
+?>
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -14,34 +44,40 @@
 </head>
 
 <body>
+    <a href="tela-de-login.php" class="btn">Voltar</a>
     <div class="login-container">
-        <h1>Cadastro</h1>
-        <label for="">Nome completo</label>
-        <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
-        <br>
-        <br>
-        <label for="">Email</label>
-        <input type="email" name="email" id="email" placeholder="Email" required>
-        <br>
-        <br>
-        <label for="">Telefone</label>
-        <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
-        <br>
-        <br>
-        <label for="">Cidade</label>
-        <input type="tel" name="cidade" id="cidade" placeholder="Telefone" required>
-        <br>
-        <br>
-        <label for="">Data nasc</label>
-        <input type="date" name="data_nascimento" id="data_nascimento" required>
-        <br>
-        <br>
-        <button>Enviar</button>
-        <br>
-        <br>
-        <a href="tela-de-login.php">Já tem uma conta? Entre com ela aqui!</a>
+        <form action="tela-de-cadastro.php" method="POST">
+            <h1>Cadastro</h1>
+            <label for="">Nome completo</label>
+            <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
+            <br>
+            <br>
+            <label for="">Email</label>
+            <input type="email" name="email" id="email" placeholder="Email" required>
+            <br>
+            <br>
+            <label for="">Senha</label>
+            <input type="password" name="senha" id="senha" placeholder="Senha" required>
+            <br>
+            <br>
+            <label for="">Telefone</label>
+            <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
+            <br>
+            <br>
+            <label for="">Cidade</label>
+            <input type="text" name="cidade" id="cidade" placeholder="Cidade" required>
+            <br>
+            <br>
+            <label for="">Data nasc</label>
+            <input type="date" name="data_nascimento" id="data_nascimento" required>
+            <br>
+            <br>
+            <input type="submit" name="submit" id="submit">
+            <br>
+            <br>
+            <a href=" tela-de-login.php">Já tem uma conta? Entre com ela aqui!</a>
+        </form>
     </div>
 </body>
 
 </html>
-<?php ?>
