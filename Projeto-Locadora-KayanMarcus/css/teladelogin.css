@@ -10,6 +10,10 @@ body{
     background-color:#000000;
 }
 
+.btn-voltar a{
+    font-size: 20px;
+    color: #fff;
+}
 
 .login-container{
     background-color: #b90808;

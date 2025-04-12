@@ -14,7 +14,7 @@
 </head>
 
 <body>
-    <div class="btn-voltar"><a href=" ../index.php">Voltar</a></div>
+    <div class="btn-voltar"><a href=" ../index.php"><i class="bi bi-arrow-return-left">voltar</i></a></div>
     <div class="login-container">
         <form action="testLogin.php" method="POST">
             <h1>Login</h1>
