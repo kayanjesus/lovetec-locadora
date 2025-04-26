@@ -26,7 +26,7 @@
         <div class="menu-h">
             <?php
             
-            echo "<br> <h1>Seja bem vindo ao sistema</h1>
+            echo "<br> <h1>Seja bem vindo usuario ao sistema</h1>
             <h5>$logado</h5>";
             ?>
         </div>

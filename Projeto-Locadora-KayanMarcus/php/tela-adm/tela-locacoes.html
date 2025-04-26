@@ -1,0 +1,71 @@
+<?php 
+    session_start();
+    // print_r($_SESSION);
+    
+    if((!isset($_SESSION['email']) == true) and (!isset($_SESSION['senha']) == true))
+    {
+        unset($_SESSION['email']);
+        unset($_SESSION['senha']);
+        header('Location: tela-de-login.php');
+    }
+    $logado = $_SESSION['email'];
+?>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela Inicial ADM</title>
+    <link rel="stylesheet" href="../../css/tela-adm-css/tela-clientes.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</head>
+
+<body>
+    <a href="../tela-de-login.php">Sair</a>
+    <nav>
+        <ul id="menu-h">
+            <li><a href="tela-clientes.html">Clientes <i class="bi bi-person-badge-fill"></i> </a></li>
+            <li><a href="tela-locadora.html">Locadora <i class="bi bi-car-front-fill"></i></a></li>
+            <li><a href="tela-veiculos.html">Veiculos <i class="bi bi-building-gear"></i></a></li>
+            <li><a href="tela-locacoes.html">Locações <i class="bi bi-calendar-check-fill"></i></a></li>
+        </ul>
+    </nav>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+
+    <main>
+        <div class="tabela-crud">
+            <table>
+                <thead>
+                    <tr>
+                    <th scope="col">Código</th>
+                    <th scope="col">Data Inicial</th>
+                    <th scope="col">Data Final</th>
+                    <th scope="col">Valor diaria</th>
+                    <th scope="col">Valor Final Locação</th>
+                    </tr>
+                </thead>
+                
+                <tbody>
+                    <tr>
+                        <th scope="col">1</th>
+                        <th scope="col">12/11/2024</th>
+                        <th scope="col">13/11/2024</th>
+                        <th scope="col">R$ 240.00</th>
+                        <th scope="col">R$ 2.340.00</th>
+                      </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+
+</html>
