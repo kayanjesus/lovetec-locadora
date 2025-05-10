@@ -26,7 +26,7 @@
     <div class="btn-voltar">><a href="tela-de-login.php">Sair</a></div>
     <nav>
         <ul id="menu-h">
-            <li><a href="tela-adm/tela-clientes.html">Clientes <i class="bi bi-person-badge-fill"></i> </a></li>
+            <li><a href="tela-adm/tela-clientes.php">Clientes <i class="bi bi-person-badge-fill"></i> </a></li>
             <li><a href="#">Locadora <i class="bi bi-car-front-fill"></i></a></li>
             <li><a href="#">Veiculos <i class="bi bi-building-gear"></i></a></li>
             <li><a href="#">Locações <i class="bi bi-calendar-check-fill"></i></a></li>

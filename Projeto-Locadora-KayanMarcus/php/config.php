@@ -3,7 +3,7 @@
     $dbHost = 'Localhost';
     $dbUsername = 'root';
     $dbPassword = '';
-    $dbName = 'formulario_marcus';
+    $dbName = 'locadora';
 
     $conexao = new mysqli($dbHost,$dbUsername,$dbPassword,$dbName);
 

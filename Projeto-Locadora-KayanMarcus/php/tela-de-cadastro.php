@@ -2,17 +2,19 @@
 
     if(isset($_POST['submit']))
     {
-    //     print_r($_POST['nome']);
-    //     print_r('<br>');
-    //     print_r($_POST['email']);
-    //     print_r('<br>');
-    //     print_r($_POST['senha']);
-    //     print_r('<br>');
-    //     print_r($_POST['telefone']);
-    //     print_r('<br>');
-    //     print_r($_POST['cidade']);
-    //     print_r('<br>');
-    //     print_r($_POST['data_nascimento']);
+        // print_r($_POST['nome']);
+        // print_r('<br>');
+        // print_r($_POST['email']);
+        // print_r('<br>');
+        // print_r($_POST['senha']);
+        // print_r('<br>');
+        // print_r($_POST['telefone']);
+        // print_r('<br>');
+        // print_r($_POST['endereco']);
+        // print_r('<br>');
+        // print_r($_POST['cnh']);
+        // print_r('<br>');
+        // print_r($_POST['data_nascimento']);
     
 
     include_once('config.php');
@@ -21,11 +23,50 @@
     $email = $_POST['email'];
     $senha = $_POST['senha'];
     $telefone = $_POST['telefone'];
-    $cidade = $_POST['cidade'];
+    $endereco = $_POST['endereco'];
     $data_nascimento = $_POST['data_nascimento'];
+    $ddd = $_POST['ddd'];
+    $cnh = $_POST['cnh'];
 
-    $result = mysqli_query($conexao, "INSERT INTO usuarios(nome,email,senha,telefone,cidade,data_nascimento) VALUES ('$nome', '$email', $senha, '$telefone', '$cidade', '$data_nascimento')");
-    header('Location: tela-de-login.php');
+    $sqlTel = "INSERT INTO Tel_cliente (ddd, telefone) VALUES ('$ddd', '$telefone')";
+    if (mysqli_query($conexao, $sqlTel)) {
+        $cod_telcliente = mysqli_insert_id($conexao); // Captura o ID gerado para Tel_cliente
+    } else {
+        die("Erro ao inserir na tabela Tel_cliente: " . mysqli_error($conexao));
+    }
+
+    // 1. Inserindo na tabela Usuario
+    $sqlUsuario = "INSERT INTO Usuario (nome, email, senha) VALUES ('$nome', '$email', '$senha')";
+    if (mysqli_query($conexao, $sqlUsuario)) {
+        $cod_usuario = mysqli_insert_id($conexao); // Captura o ID gerado para Usuario
+    } else {
+        die("Erro ao inserir na tabela Usuario: " . mysqli_error($conexao));
+    }
+
+    // 2. Inserindo na tabela Endereco_cliente
+    $sqlEndereco = "INSERT INTO Endereco_cliente (endereco, principal) VALUES ('$endereco', 1)";
+    if (mysqli_query($conexao, $sqlEndereco)) {
+        $cod_endereco = mysqli_insert_id($conexao); // Captura o ID gerado para Endereco_cliente
+    } else {
+        die("Erro ao inserir na tabela Endereco_cliente: " . mysqli_error($conexao));
+    }
+
+    // 4. Inserindo na tabela Cliente
+    $sqlcliente = "
+    INSERT INTO cliente (cod_endereco, cod_telcliente, cod_usuario, nome, data_nascimento, cnh) 
+    VALUES ('$cod_endereco', '$cod_telcliente', '$cod_usuario', '$nome', '$data_nascimento', '$cnh')
+    ";
+    if (mysqli_query($conexao, $sqlcliente)) {
+    header('Location: tela-de-login.php'); // Redireciona para a tela de login
+    } else {
+    die("Erro ao inserir na tabela Cliente: " . mysqli_error($conexao));
+    }
+    
+    // header('Location: tela-de-login.php');
+    
+
+    // $result = mysqli_query($conexao, "INSERT INTO Usuario(nome,email,senha,telefone,cidade,data_nascimento) VALUES ('$nome', '$email', $senha, '$telefone', '$cidade', '$data_nascimento')");
+    // header('Location: tela-de-login.php');
     }
 ?>
 <!DOCTYPE html>
@@ -64,12 +105,20 @@
             <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
             <br>
             <br>
-            <label for="">Cidade</label>
-            <input type="text" name="cidade" id="cidade" placeholder="Cidade" required>
+            <label for="">DDD</label>
+            <input type="number" name="ddd" id="ddd" placeholder="ddd" required>
             <br>
             <br>
-            <label for="">Data nasc</label>
+            <label for="">Endereço</label>
+            <input type="text" name="endereco" id="endereco" placeholder="endereço" required>
+            <br>
+            <br>
+            <label for="">Data de nascimento</label>
             <input type="date" name="data_nascimento" id="data_nascimento" required>
+            <br>
+            <br>
+            <label for="">CNH</label>
+            <input type="number" name="cnh" id="cnh" required>
             <br>
             <br>
             <input type="submit" name="submit" id="submit">

@@ -6,6 +6,8 @@
     font-family: "Open Sans", sans-serif;
 }
 
+
+
 body{
     background-color:#000000;
 }
@@ -70,3 +72,4 @@ button{
 button:hover{
    opacity: 0.4;
 }
+
