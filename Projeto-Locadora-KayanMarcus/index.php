@@ -17,11 +17,10 @@
 <body>
     <nav>
         <ul id="menu-h">
-            <li><a href="#">Home <i class="bi bi-house-door-fill"></i> </a></li>
-            <li><a href="#">Sobre <i class="bi bi-file-earmark-person"></i></a></li>
-            <li><a href="#">Links <i class="bi bi-chat-left-heart-fill"></i></a></li>
-            <li><a href="#">Contatos <i class="bi bi-person-lines-fill"></i></a></li>
-            <li><a href="php\tela-de-login.php">Entrar    <i class="bi bi-person-circle"></i></a></li>
+            <li><a href="index.php">Home <i class="bi bi-house-door-fill"></i> </a></li>
+            <li><a href="sobre.html">Sobre <i class="bi bi-file-earmark-person"></i></a></li>
+            <li><a href="links.html">Links <i class="bi bi-chat-left-heart-fill"></i></a></li>
+            <li><a href="php\tela-de-login.php">Entrar <i class="bi bi-person-circle"></i></a></li>
         </ul>
     </nav>
 
@@ -31,48 +30,45 @@
             <div class="content">
                 <h1>Bem vindo a LOVETEC</h1>
                 <p>A sua locadora de veículos preferida.</p>
-                <a href="php/tela-de-login.php" class="btn">Entrar</a>
+                <a href="php/tela-de-login.php" class="btn">Alugar</a>
             </div>
         </div>
     </section>
 
-    <section id="cards">
+  <!--  <section id="cards">
         <div class="card-container">
             <div class="card">
                 <img src="img/onix-preto.png" alt="">
                 <div class="card-content">
                     <h3>Onix Preto</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi voluptatem distinctio nemo at
-                        dolores, minus harum blanditiis rerum corrupti eligendi quos veniam aliquam, vel cumque
-                        placeat
-                        vero ex assumenda quas?</p>
-                    <a href="#" class="btn">Alugar</a>
+                    <p>Pelo volante do Onix 2025 você tem controle total sobre o carro, podendo acionar a velocidade de
+                        cruzeiro, o assistente de partida em aclivee câmera de ré; além disso, você ainda navega por
+                        diversas outras funções integradas pelo MyLink e pelo app myChevrolet.</p>
+                    <a href="php/tela-de-login.php" class="btn">Alugar</a>
                 </div>
             </div>
             <div class="card">
                 <img src="img/onix-vermelho.png" alt="">
                 <div class="card-content">
                     <h3>Onix Vermelho</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi voluptatem distinctio nemo at
-                        dolores, minus harum blanditiis rerum corrupti eligendi quos veniam aliquam, vel cumque
-                        placeat
-                        vero ex assumenda quas?</p>
-                    <a href="#" class="btn">Alugar</a>
+                    <p>Pelo volante do Onix 2025 você tem controle total sobre o carro, podendo acionar a velocidade de
+                        cruzeiro, o assistente de partida em aclivee câmera de ré; além disso, você ainda navega por
+                        diversas outras funções integradas pelo MyLink e pelo app myChevrolet.</p>
+                    <a href="php/tela-de-login.php" class="btn">Alugar</a>
                 </div>
             </div>
             <div class="card">
                 <img src="img/onix-amarelo.png" alt="">
                 <div class="card-content">
                     <h3>Onix Amarelo</h3>
-                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quasi voluptatem distinctio nemo at
-                        dolores, minus harum blanditiis rerum corrupti eligendi quos veniam aliquam, vel cumque
-                        placeat
-                        vero ex assumenda quas?</p>
-                    <a href="#" class="btn">Alugar</a>
+                    <p>Pelo volante do Onix 2025 você tem controle total sobre o carro, podendo acionar a velocidade de
+                        cruzeiro, o assistente de partida em aclivee câmera de ré; além disso, você ainda navega por
+                        diversas outras funções integradas pelo MyLink e pelo app myChevrolet.</p>
+                    <a href="php/tela-de-login.php" class="btn">Alugar</a>
                 </div>
             </div>
         </div>
-    </section>
+    </section> -->
 
 
 </body>

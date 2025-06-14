@@ -46,42 +46,52 @@ WHERE Usuario.cod_usuario = '$cod_usuario';
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
     <a href="../tela-clientes.php" class="btn">Voltar</a>
     <div class="login-container">
-        <h1>Visualizar Usuário</h1>
 
-        <label for="">Nome completo</label>
+        <h1><i class="bi bi-eye"></i>Visualizar Usuário</h1>
+        <hr>
+        <label for="">Nome completo:</label>
         <p><?= htmlspecialchars($userData['nome']) ?></p>
-        <br>
 
-        <label for="">Email</label>
+
+        <hr>
+
+        <label for="">Email:</label>
         <p><?= htmlspecialchars($userData['email']) ?></p>
-        <br>
 
-        <label for="">Senha</label>
+        <hr>
+
+        <label for="">Senha:</label>
         <p><?= htmlspecialchars($userData['senha']) ?></p>
-        <br>
 
-        <label for="">Telefone</label>
+        <hr>
+
+        <label for="">Telefone:</label>
         <p><?= htmlspecialchars($userData['telefone']) ?></p>
-        <br>
 
-        <label for="">DDD</label>
+        <hr>
+
+        <label for="">DDD:</label>
         <p><?= htmlspecialchars($userData['ddd']) ?></p>
-        <br>
 
-        <label for="">Endereço</label>
+        <hr>
+
+        <label for="">Endereço:</label>
         <p><?= htmlspecialchars($userData['endereco']) ?></p>
-        <br>
 
-        <label for="">Data de nascimento</label>
+        <hr>
+
+        <label for="">Data de nascimento:</label>
         <p><?= htmlspecialchars($userData['data_nascimento']) ?></p>
-        <br>
 
-        <label for="">CNH</label>
+        <hr>
+
+        <label for="">CNH:</label>
         <p><?= htmlspecialchars($userData['cnh']) ?></p>
         <br>
     </div>

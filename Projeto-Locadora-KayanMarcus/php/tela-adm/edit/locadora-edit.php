@@ -82,25 +82,29 @@ if (isset($_POST['editar_locadora'])) {
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <h2>Editar Locadora</h2>
+
     <a href="../tela-clientes.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="locadora-edit.php?id=<?php echo $cod_locadora; ?>" method="POST">
+            <h1><i class="bi bi-pencil-square"></i>Editar Locadora</h1>
+            <hr>
             <label for="nome">Nome:</label>
             <input type="text" id="nome" name="nome" value="<?php echo $row['nome']; ?>" required><br><br>
-
+            <hr>
             <label for="cnpj">CNPJ:</label>
             <input type="text" id="cnpj" name="cnpj" value="<?php echo $row['cnpj']; ?>" required><br><br>
-
+            <hr>
             <label for="endereco">Endereço:</label>
             <input type="text" id="endereco" name="endereco" value="<?php echo $row['endereco']; ?>" required><br><br>
+            <hr>
 
             <label for="ddd">DDD:</label>
             <input type="text" id="ddd" name="ddd" value="<?php echo $row['ddd']; ?>" required><br><br>
-
+            <hr>
             <label for="telefone">Telefone:</label>
             <input type="text" id="telefone" name="telefone" value="<?php echo $row['telefone']; ?>" required><br><br>
 

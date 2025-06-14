@@ -30,7 +30,7 @@ if (!isset($conexao)) {
 </head>
 
 <body>
-    <a href="../tela-de-login.php">Sair</a>
+    <a href="../tela-de-login.php"><i class="bi bi-box-arrow-left"></i> Sair</a>
     <nav>
         <ul id="menu-h">
             <li><a href="tela-clientes.php">Clientes <i class="bi bi-person-badge-fill"></i> </a></li>
@@ -41,11 +41,13 @@ if (!isset($conexao)) {
     </nav>
 
     <main>
-        <br><br><br><br><br><br>
+
 
         <div class="tabela-crud">
-            <h2 class="titulo-tabela">Lista de Locações</h2>
-            <a href="create/locacoes-create.php" class="btn-adicionar">Adicionar Locação</a>
+            <h2 class="titulo-tabela"><i class="bi bi-list-nested"></i> Lista de Locações <i
+                    class="bi bi-calendar-check-fill"></i></h2>
+            <a href="create/locacoes-create.php" class="btn-adicionar"><i class="bi bi-plus-square"></i> Adicionar
+                Locação</a>
             <table>
                 <thead>
                     <tr>

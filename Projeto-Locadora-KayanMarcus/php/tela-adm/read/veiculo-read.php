@@ -43,38 +43,39 @@ if (isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
     <a href="../tela-veiculos.php" class="btn">Voltar</a>
     <div class="login-container">
-        <h1>Visualizar Veículo</h1>
-
-        <label for="">Nome do Veículo</label>
+        <h1><i class="bi bi-eye"></i>Visualizar Veículo</h1>
+        <hr>
+        <label for="">Nome do Veículo:</label>
         <p><?= htmlspecialchars($veiculoData['veiculo_nome']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Placa</label>
+        <label for="">Placa:</label>
         <p><?= htmlspecialchars($veiculoData['placa']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Valor da Diária</label>
+        <label for="">Valor da Diária:</label>
         <p>R$ <?= htmlspecialchars($veiculoData['valor_diaria']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Ano de Fabricação</label>
+        <label for="">Ano de Fabricação:</label>
         <p><?= htmlspecialchars($veiculoData['ano_fabricacao']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Cor</label>
+        <label for="">Cor:</label>
         <p><?= htmlspecialchars($veiculoData['cor']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Modelo</label>
+        <label for="">Modelo:</label>
         <p><?= htmlspecialchars($veiculoData['modelo']) ?></p>
-        <br>
+        <hr>
 
-        <label for="">Locadora</label>
+        <label for="">Locadora:</label>
         <p><?= htmlspecialchars($veiculoData['locadora_nome']) ?></p>
         <br>
     </div>

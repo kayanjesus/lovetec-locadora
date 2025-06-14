@@ -30,33 +30,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tela de Cadastro de Locadora</title>
     <link rel="stylesheet" href="../../../css/create-css/cliente-create.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <a href="tela-locadoras.php" class="btn">Voltar</a>
+    <a href="../tela-locadora.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="locadora-create.php" method="POST">
-            <h1>Cadastro de Locadora</h1>
-
+            <h1><i class="bi bi-plus-square"></i> Cadastro de Locadora</h1>
+            <hr>
             <label for="">Nome da Locadora</label>
             <input type="text" name="nome" id="nome" placeholder="Nome da Locadora" required>
-            <br><br>
+            <hr>
 
             <label for="">CNPJ</label>
             <input type="text" name="cnpj" id="cnpj" placeholder="CNPJ" required>
-            <br><br>
+            <hr>
+
 
             <label for="">Telefone</label>
             <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
-            <br><br>
+            <hr>
 
             <label for="">DDD</label>
             <input type="number" name="ddd" id="ddd" placeholder="DDD" required>
-            <br><br>
+            <hr>
 
             <label for="">Endereço</label>
             <input type="text" name="endereco" id="endereco" placeholder="Endereço" required>
-            <br><br>
+            <hr>
 
             <input type="submit" name="submit" id="submit" value="Cadastrar">
         </form>

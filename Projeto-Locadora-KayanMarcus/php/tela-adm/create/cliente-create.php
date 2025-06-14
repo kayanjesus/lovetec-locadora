@@ -82,45 +82,39 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
-    <a href="tela-clientes.php" class="btn">Voltar</a>
+    <a href="../tela-clientes.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="cliente-create.php" method="POST">
-            <h1>Cadastro</h1>
+            <h1><i class="bi bi-plus-square"></i> Cadastro</h1>
+            <hr>
             <label for="">Nome completo</label>
             <input type="text" name="nome" id="nome" placeholder="Nome Completo" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Email</label>
             <input type="email" name="email" id="email" placeholder="Email" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Senha</label>
             <input type="password" name="senha" id="senha" placeholder="Senha" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Telefone</label>
             <input type="tel" name="telefone" id="telefone" placeholder="Telefone" required>
-            <br>
-            <br>
+            <hr>
             <label for="">DDD</label>
             <input type="number" name="ddd" id="ddd" placeholder="ddd" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Endereço</label>
             <input type="text" name="endereco" id="endereco" placeholder="endereço" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Data de nascimento</label>
             <input type="date" name="data_nascimento" id="data_nascimento" required>
-            <br>
-            <br>
+            <hr>
             <label for="">CNH</label>
             <input type="number" name="cnh" id="cnh" required>
-            <br>
-            <br>
+            <hr>
             <input type="submit" name="submit" id="submit">
             <br>
             <br>

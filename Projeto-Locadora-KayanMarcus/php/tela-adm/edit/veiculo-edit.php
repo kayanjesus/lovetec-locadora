@@ -51,42 +51,44 @@ if (isset($_POST['submit'])) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Editar Veículo</title>
     <link rel="stylesheet" href="../../../css/create-css/cliente-create.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
     <a href="../tela-veiculos.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="" method="POST">
-            <h1>Editar Veículo</h1>
+            <h1><i class="bi bi-pencil-square"></i>Editar Veículo</h1>
+
             <?php if (isset($erro)): ?>
             <div style="color: red; margin-bottom: 15px;"><?php echo $erro; ?></div>
             <?php endif; ?>
-
+            <hr>
             <label for="nome">Nome do Veículo</label>
             <input type="text" name="nome" id="nome" value="<?php echo $veiculo['nome']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="placa">Placa</label>
             <input type="text" name="placa" id="placa" value="<?php echo $veiculo['placa']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="valor_diaria">Valor da Diária (R$)</label>
             <input type="number" step="0.01" name="valor_diaria" id="valor_diaria"
                 value="<?php echo $veiculo['valor_diaria']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="ano_fabricacao">Ano de Fabricação</label>
             <input type="number" name="ano_fabricacao" id="ano_fabricacao"
                 value="<?php echo $veiculo['ano_fabricacao']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="cor">Cor</label>
             <input type="text" name="cor" id="cor" value="<?php echo $veiculo['cor']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="modelo">Modelo</label>
             <input type="text" name="modelo" id="modelo" value="<?php echo $veiculo['modelo']; ?>" required>
-            <br><br>
+            <hr>
 
             <label for="cod_locadora">Código da Locadora</label>
             <input type="number" name="cod_locadora" id="cod_locadora" value="<?php echo $veiculo['cod_locadora']; ?>"

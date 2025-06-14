@@ -23,7 +23,7 @@
 </head>
 
 <body>
-    <div class="btn-voltar">><a href="tela-de-login.php">Sair</a></div>
+    <div class="btn-voltar"><a href="tela-de-login.php">Sair</a></div>
     <nav>
         <ul id="menu-h">
             <li><a href="tela-adm/tela-clientes.php">Clientes <i class="bi bi-person-badge-fill"></i> </a></li>

@@ -52,14 +52,15 @@ if (isset($_POST['submit'])) {
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
     <a href="../tela-veiculos.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="veiculo-create.php" method="POST">
-            <h1>Cadastro de Veículo</h1>
-
+            <h1><i class="bi bi-plus-square"></i> Cadastro de Veículo</h1>
+            <hr>
             <!-- Exibe mensagem de erro, se houver -->
             <?php if (isset($erro)): ?>
             <div style="color: red; margin-bottom: 15px;"><?php echo $erro; ?></div>
@@ -67,32 +68,32 @@ if (isset($_POST['submit'])) {
 
             <label for="nome">Nome do Veículo</label>
             <input type="text" name="nome" id="nome" placeholder="Nome do Veículo" required>
-            <br><br>
+            <hr>
 
             <label for="placa">Placa</label>
             <input type="text" name="placa" id="placa" placeholder="Placa (ex: ABC-1234)" required>
-            <br><br>
+            <hr>
 
             <label for="valor_diaria">Valor da Diária (R$)</label>
             <input type="number" step="0.01" name="valor_diaria" id="valor_diaria" placeholder="Valor da Diária"
                 required>
-            <br><br>
+            <hr>
 
             <label for="ano_fabricacao">Ano de Fabricação</label>
             <input type="number" name="ano_fabricacao" id="ano_fabricacao" placeholder="Ano de Fabricação" required>
-            <br><br>
+            <hr>
 
             <label for="cor">Cor</label>
             <input type="text" name="cor" id="cor" placeholder="Cor do Veículo" required>
-            <br><br>
+            <hr>
 
             <label for="modelo">Modelo</label>
             <input type="text" name="modelo" id="modelo" placeholder="Modelo do Veículo" required>
-            <br><br>
+            <hr>
 
             <label for="cod_locadora">Código da Locadora</label>
             <input type="number" name="cod_locadora" id="cod_locadora" placeholder="Código da Locadora" required>
-            <br><br>
+            <hr>
 
             <input type="submit" name="submit" id="submit">
         </form>

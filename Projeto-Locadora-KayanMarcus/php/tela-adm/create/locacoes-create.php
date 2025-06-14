@@ -1,7 +1,6 @@
 <?php 
-
 if (isset($_POST['submit'])) {
-    include_once('../../config.php');
+    include_once('../config.php');
 
     $cod_veiculo = $_POST['cod_veiculo'];
     $cod_cliente = $_POST['cod_cliente'];
@@ -46,6 +45,7 @@ if (isset($_POST['submit'])) {
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
@@ -53,31 +53,26 @@ if (isset($_POST['submit'])) {
     <div class="login-container">
         <form action="" method="POST">
             <!-- Ação vazia para enviar para o próprio arquivo -->
-            <h1>Cadastro de Locação</h1>
+            <h1><i class="bi bi-plus-square"></i> Cadastro de Locação</h1>
+            <hr>
             <label for="">Código do Veículo</label>
             <input type="number" name="cod_veiculo" id="cod_veiculo" placeholder="Código do Veículo" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Código do Cliente</label>
             <input type="number" name="cod_cliente" id="cod_cliente" placeholder="Código do Cliente" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Data da Locação</label>
             <input type="date" name="data_locacao" id="data_locacao" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Data de Devolução</label>
             <input type="date" name="data_devolucao" id="data_devolucao" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Valor da Diária</label>
             <input type="number" name="valor_diaria" id="valor_diaria" placeholder="Valor da Diária" required>
-            <br>
-            <br>
+            <hr>
             <label for="">Valor Final</label>
             <input type="number" name="valor_final" id="valor_final" placeholder="Valor Final" required>
-            <br>
-            <br>
+            <hr>
             <input type="submit" name="submit" id="submit">
             <br>
             <br>

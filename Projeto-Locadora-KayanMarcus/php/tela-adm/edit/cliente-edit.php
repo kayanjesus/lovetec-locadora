@@ -83,43 +83,44 @@ if(isset($_POST['submit'])) {
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>
     <a href="../tela-clientes.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="" method="POST">
-            <h1>Editar Usuário</h1>
+            <h1><i class="bi bi-pencil-square"></i>Editar Usuário</h1>
             <input type="hidden" name="id" value="<?= htmlspecialchars($userData['cod_usuario']) ?>">
-
+            <hr>
             <label for="">Nome completo</label>
             <input type="text" value="<?= htmlspecialchars($userData['nome']) ?>" name="nome" id="nome"
                 placeholder="Nome Completo" required>
-
+            <hr>
             <label for="">Email</label>
             <input type="email" value="<?= htmlspecialchars($userData['email']) ?>" name="email" id="email"
                 placeholder="Email" required>
-
+            <hr>
             <label for="">Senha</label>
             <input type="password" name="senha" value="<?= htmlspecialchars($userData['senha']) ?>" id="senha"
                 placeholder="Senha" required>
-
+            <hr>
             <label for="">Telefone</label>
             <input type="tel" name="telefone" value="<?= htmlspecialchars($userData['telefone']) ?>" id="telefone"
                 placeholder="Telefone" required>
-
+            <hr>
             <label for="">DDD</label>
             <input type="number" value="<?= htmlspecialchars($userData['ddd']) ?>" name="ddd" id="ddd" placeholder="DDD"
                 required>
-
+            <hr>
             <label for="">Endereço</label>
             <input type="text" value="<?= htmlspecialchars($userData['endereco']) ?>" name="endereco" id="endereco"
                 placeholder="Endereço" required>
-
+            <hr>
             <label for="">Data de nascimento</label>
             <input type="date" value="<?= htmlspecialchars($userData['data_nascimento']) ?>" name="data_nascimento"
                 id="data_nascimento" required>
-
+            <hr>
             <label for="">CNH</label>
             <input type="number" value="<?= htmlspecialchars($userData['cnh']) ?>" name="cnh" id="cnh" required>
 
