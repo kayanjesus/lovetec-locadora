@@ -10,10 +10,10 @@ if((!isset($_SESSION['email']) == true) and (!isset($_SESSION['senha']) == true)
 }
 $logado = $_SESSION['email'];
 
-// Inclui a conexão com o banco de dados
+
 include_once('../../config.php');
 
-// Verifica se a conexão foi estabelecida
+
 if (!isset($conexao)) {
     die("Erro: Conexão com o banco de dados não foi estabelecida.");
 }
@@ -43,7 +43,6 @@ if (isset($_GET['id'])) {
     }
 }
 
-// Verifica se o formulário de edição foi enviado
 if (isset($_POST['editar_locadora'])) {
     // Obtém os dados do formulário
     $nome = $_POST['nome'];
@@ -58,7 +57,7 @@ if (isset($_POST['editar_locadora'])) {
     if ($stmt = $conexao->prepare($sql)) {
         $stmt->bind_param("sssssi", $nome, $cnpj, $endereco, $ddd, $telefone, $cod_locadora);
         if ($stmt->execute()) {
-            // Redireciona após a edição
+          
             header('Location: ../tela-locadora.php');
         } else {
             echo "Erro ao atualizar locadora: " . $stmt->error;

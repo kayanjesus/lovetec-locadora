@@ -56,8 +56,11 @@ if (isset($_SESSION['cod_cliente'])) {
     </nav>
     <br>
     <br>
+    <br>
+    <br>
     <div class="tabela-crud">
-        <h1>Minhas Locações</h1>
+        <h1>Minhas Locações <i class="bi bi-calendar-check-fill"></i></h1>
+        <p>Acompanhe suas locações aqui!</p>
         <?php if (mysqli_num_rows($result) > 0): ?>
         <table>
             <thead>

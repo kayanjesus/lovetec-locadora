@@ -30,28 +30,28 @@
 
     $sqlTel = "INSERT INTO Tel_cliente (ddd, telefone) VALUES ('$ddd', '$telefone')";
     if (mysqli_query($conexao, $sqlTel)) {
-        $cod_telcliente = mysqli_insert_id($conexao); // Captura o ID gerado para Tel_cliente
+        $cod_telcliente = mysqli_insert_id($conexao); 
     } else {
         die("Erro ao inserir na tabela Tel_cliente: " . mysqli_error($conexao));
     }
 
-    // 1. Inserindo na tabela Usuario
+   
     $sqlUsuario = "INSERT INTO Usuario (nome, email, senha) VALUES ('$nome', '$email', '$senha')";
     if (mysqli_query($conexao, $sqlUsuario)) {
-        $cod_usuario = mysqli_insert_id($conexao); // Captura o ID gerado para Usuario
+        $cod_usuario = mysqli_insert_id($conexao); 
     } else {
         die("Erro ao inserir na tabela Usuario: " . mysqli_error($conexao));
     }
 
-    // 2. Inserindo na tabela Endereco_cliente
+     
     $sqlEndereco = "INSERT INTO Endereco_cliente (endereco, principal) VALUES ('$endereco', 1)";
     if (mysqli_query($conexao, $sqlEndereco)) {
-        $cod_endereco = mysqli_insert_id($conexao); // Captura o ID gerado para Endereco_cliente
+        $cod_endereco = mysqli_insert_id($conexao); 
     } else {
         die("Erro ao inserir na tabela Endereco_cliente: " . mysqli_error($conexao));
     }
 
-    // 4. Inserindo na tabela Cliente
+   
     $sqlcliente = "
     INSERT INTO cliente (cod_endereco, cod_telcliente, cod_usuario, nome, data_nascimento, cnh) 
     VALUES ('$cod_endereco', '$cod_telcliente', '$cod_usuario', '$nome', '$data_nascimento', '$cnh')
@@ -82,7 +82,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 
 <body>

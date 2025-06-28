@@ -1,5 +1,5 @@
 <?php 
-include_once('../../config.php'); // Certifique-se de que o arquivo de configuração está correto.
+include_once('../../config.php'); 
 
 if(isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     $cod_usuario = mysqli_real_escape_string($conexao, $_GET['id']); // Escapa o valor para evitar injeção SQL
@@ -24,7 +24,7 @@ if(isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     $query = mysqli_query($conexao, $sql);
 
     if(mysqli_num_rows($query) > 0) {
-        $userData = mysqli_fetch_assoc($query); // Obtém os dados do usuário como um array associativo
+        $userData = mysqli_fetch_assoc($query);
     } else {
         die("Usuário não encontrado.");
     }
@@ -32,7 +32,7 @@ if(isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     die("ID de usuário não fornecido.");
 }
 
-// Verifica se o formulário foi submetido via POST
+
 if(isset($_POST['submit'])) {
     // Coleta os dados enviados pelo formulário
     $nome = mysqli_real_escape_string($conexao, $_POST['nome']);

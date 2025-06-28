@@ -9,10 +9,10 @@ if((!isset($_SESSION['email']) == true) and (!isset($_SESSION['senha']) == true)
 }
 $logado = $_SESSION['email'];
 
-// Inclui a conexão com o banco de dados
+
 include_once('../config.php');
 
-// Verifica se a conexão foi estabelecida
+
 if (!isset($conexao)) {
     die("Erro: Conexão com o banco de dados não foi estabelecida.");
 }
@@ -63,7 +63,7 @@ if (!isset($conexao)) {
                 </thead>
                 <tbody>
                     <?php
-                    // Verifica se a conexão é válida antes de executar a consulta
+                  
                     if (isset($conexao)) {
                         // Consulta SQL para obter as locações com dados do veículo e cliente
                         $sql = "SELECT 

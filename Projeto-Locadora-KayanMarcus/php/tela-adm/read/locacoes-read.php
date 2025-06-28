@@ -1,5 +1,5 @@
 <?php
-include_once('../../config.php'); // Certifique-se de que o arquivo de configuração está correto.
+include_once('../../config.php'); 
 
 if (isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     $cod_locacao = mysqli_real_escape_string($conexao, $_GET['id']); // Escapa o valor para evitar injeção SQL
@@ -60,7 +60,7 @@ if (isset($_GET['id'])) { // Verifica se o ID foi passado via GET
 
         <label for="">Modelo do Veículo</label>
         <p><?= htmlspecialchars($locacaoData['veiculo_modelo']) ?></p>
-        <br>
+        <hr>
 
         <label for="">Código do Cliente</label>
         <p><?= htmlspecialchars($locacaoData['cod_cliente']) ?></p>

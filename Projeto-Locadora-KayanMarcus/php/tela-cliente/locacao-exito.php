@@ -3,14 +3,14 @@ include_once('../config.php');
 session_start();
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cod_cliente'], $_POST['cod_veiculo'], $_POST['data_locacao'], $_POST['data_devolucao'], $_POST['valor_diaria'])) {
-    // Sanitizar e validar os dados recebidos
+   
     $cod_cliente = (int)$_POST['cod_cliente'];
     $cod_veiculo = (int)$_POST['cod_veiculo'];
     $data_locacao = mysqli_real_escape_string($conexao, $_POST['data_locacao']);
     $data_devolucao = mysqli_real_escape_string($conexao, $_POST['data_devolucao']);
     $valor_diaria = (float)$_POST['valor_diaria'];
 
-    // Validações adicionais
+   
     if (!$cod_cliente || !$cod_veiculo || !$data_locacao || !$data_devolucao || !$valor_diaria) {
         die('Erro: Dados inválidos fornecidos.');
     }
@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cod_cliente'], $_POST
 
         if (mysqli_query($conexao, $sqlLocacao)) {
             header('Location: tela-aluguel-veiculos.php');
-            exit; // Encerra o script após o redirecionamento
+            exit; 
         } else {
             die("Erro ao registrar a locação: " . mysqli_error($conexao));
         }
@@ -49,7 +49,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cod_cliente'], $_POST
         die('Erro: Cliente não encontrado.');
     }
 } elseif (isset($_GET['cod_cliente'], $_GET['cod_veiculo'])) {
-    // Recuperar os parâmetros enviados via GET
+    
     $cod_cliente = (int)$_GET['cod_cliente'];
     $cod_veiculo = (int)$_GET['cod_veiculo'];
 

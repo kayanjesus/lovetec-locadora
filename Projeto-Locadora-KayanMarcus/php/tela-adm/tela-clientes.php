@@ -9,10 +9,10 @@ if((!isset($_SESSION['email']) == true) and (!isset($_SESSION['senha']) == true)
 }
 $logado = $_SESSION['email'];
 
-// Inclui a conexão com o banco de dados
+
 include_once('../config.php');
 
-// Verifica se a conexão foi estabelecida
+
 if (!isset($conexao)) {
     die("Erro: Conexão com o banco de dados não foi estabelecida.");
 }
@@ -62,7 +62,7 @@ if (!isset($conexao)) {
                 </thead>
                 <tbody>
                     <?php
-                    // Verifica se a conexão é válida antes de executar a consulta
+                    
                     if (isset($conexao)) {
                         // Consulta SQL para obter os clientes
                         $sql = "SELECT 
@@ -77,17 +77,17 @@ if (!isset($conexao)) {
         INNER JOIN Tel_cliente ON Cliente.cod_telcliente = Tel_cliente.cod_telcliente"; // Substitua "clientes" pelo nome correto da tabela
                         $resultado = $conexao->query($sql);
 
-                        // Verifica se existem resultados
+                        
                         if ($resultado && $resultado->num_rows > 0) {
                             while ($row = $resultado->fetch_assoc()) {
                                
                                 echo "<tr>";
-                                echo "<th>" . $row['cod_cliente'] . "</th>"; // Substitua 'id' pelo nome correto do campo
-                                echo "<th>" . $row['nome'] . "</th>"; // Substitua 'nome' pelo nome correto do campo
-                                echo "<th>" . $row['data_nascimento'] . "</th>"; // Substitua 'data_nascimento'
-                                echo "<th>" . $row['cnh'] . "</th>"; // Substitua 'numero_cnh'
-                                echo "<th>" . $row['cod_endereco'] . "</th>"; // Substitua 'endereco'
-                                echo "<th>" . $row['cod_telcliente'] . "</th>"; // Substitua 'telefone'
+                                echo "<th>" . $row['cod_cliente'] . "</th>"; 
+                                echo "<th>" . $row['nome'] . "</th>";
+                                echo "<th>" . $row['data_nascimento'] . "</th>"; 
+                                echo "<th>" . $row['cnh'] . "</th>"; 
+                                echo "<th>" . $row['cod_endereco'] . "</th>";
+                                echo "<th>" . $row['cod_telcliente'] . "</th>"; 
                                 echo "<th>
                                     <a href='read/cliente-read.php?id=" . $row['cod_cliente'] . "'>Visualizar</a>
                                     <a href='edit/cliente-edit.php?id=" . $row['cod_cliente'] . "'>Editar</a>

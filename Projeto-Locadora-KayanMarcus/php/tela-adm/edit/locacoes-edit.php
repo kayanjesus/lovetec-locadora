@@ -1,8 +1,8 @@
 <?php 
-include_once('../../config.php'); // Certifique-se de que o arquivo de configuração está correto.
+include_once('../../config.php'); 
 
 if(isset($_GET['id'])) { // Verifica se o ID da locação foi passado via GET
-    $cod_locacao = mysqli_real_escape_string($conexao, $_GET['id']); // Escapa o valor para evitar injeção SQL
+    $cod_locacao = mysqli_real_escape_string($conexao, $_GET['id']); 
     $sql = "
     SELECT 
         Locacao.cod_locacao,
@@ -23,7 +23,7 @@ if(isset($_GET['id'])) { // Verifica se o ID da locação foi passado via GET
     $query = mysqli_query($conexao, $sql);
 
     if(mysqli_num_rows($query) > 0) {
-        $locacaoData = mysqli_fetch_assoc($query); // Obtém os dados da locação como um array associativo
+        $locacaoData = mysqli_fetch_assoc($query); 
     } else {
         die("Locação não encontrada.");
     }
@@ -113,7 +113,7 @@ function calcularValorFinal($data_locacao, $data_devolucao, $valor_diaria) {
             <label for="">Valor Diária</label>
             <input type="number" name="valor_diaria" value="<?= htmlspecialchars($locacaoData['valor_diaria']) ?>"
                 id="valor_diaria" placeholder="Valor Diária" required>
-            <hr>>
+            <hr>
             <label for="">Valor Final</label>
             <input type="number" name="valor_final" value="<?= htmlspecialchars($locacaoData['valor_final']) ?>"
                 id="valor_final" placeholder="Valor Final" readonly>
@@ -121,7 +121,7 @@ function calcularValorFinal($data_locacao, $data_devolucao, $valor_diaria) {
             <label for="">Cliente</label>
             <select name="cod_cliente" id="cod_cliente" required>
 
-                <!-- Aqui você pode preencher com os dados dos clientes -->
+
                 <?php
                 $clientes_sql = "SELECT cod_cliente, nome FROM Cliente";
                 $clientes_result = mysqli_query($conexao, $clientes_sql);
@@ -134,7 +134,7 @@ function calcularValorFinal($data_locacao, $data_devolucao, $valor_diaria) {
             <hr>
             <label for="">Veículo</label>
             <select name="cod_veiculo" id="cod_veiculo" required>
-                <!-- Aqui você pode preencher com os dados dos veículos -->
+
                 <?php
                 $veiculos_sql = "SELECT cod_veiculo, nome FROM Veiculo";
                 $veiculos_result = mysqli_query($conexao, $veiculos_sql);

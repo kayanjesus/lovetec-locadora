@@ -1,12 +1,12 @@
 <?php
 include_once('../../config.php');
 
-// Verifica se o ID foi passado
+// Verifica se o ID já foi passado
 if (!isset($_GET['id'])) {
     die('ID do veículo não informado.');
 }
 
-// Obtém os dados do veículo pelo ID
+
 $id = $_GET['id'];
 $sql = "SELECT * FROM veiculo WHERE cod_veiculo = ?";
 $stmt = mysqli_prepare($conexao, $sql);

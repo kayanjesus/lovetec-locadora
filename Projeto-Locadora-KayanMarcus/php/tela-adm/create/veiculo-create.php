@@ -3,7 +3,7 @@
 if (isset($_POST['submit'])) {
     include_once('../../config.php');
 
-    // Pegando os valores do formulário
+    
     $nome = $_POST['nome'];
     $placa = $_POST['placa'];
     $valor_diaria = $_POST['valor_diaria'];
@@ -12,7 +12,7 @@ if (isset($_POST['submit'])) {
     $modelo = $_POST['modelo'];
     $cod_locadora = $_POST['cod_locadora'];
 
-    // Preparar e verificar o código da locadora
+  
     $sqlCheckLocadora = "SELECT cod_locadora FROM Locadora WHERE cod_locadora = ?";
     $stmtCheck = mysqli_prepare($conexao, $sqlCheckLocadora);
     mysqli_stmt_bind_param($stmtCheck, "i", $cod_locadora);
@@ -30,7 +30,7 @@ if (isset($_POST['submit'])) {
             // Redireciona para a tela de veículos com sucesso
             header('Location: ../tela-veiculos.php');
         } else {
-            // Exibe erro ao inserir veículo
+            
             $erro = "Erro ao inserir o veículo: " . mysqli_error($conexao);
         }
     } else {
@@ -61,7 +61,7 @@ if (isset($_POST['submit'])) {
         <form action="veiculo-create.php" method="POST">
             <h1><i class="bi bi-plus-square"></i> Cadastro de Veículo</h1>
             <hr>
-            <!-- Exibe mensagem de erro, se houver -->
+
             <?php if (isset($erro)): ?>
             <div style="color: red; margin-bottom: 15px;"><?php echo $erro; ?></div>
             <?php endif; ?>

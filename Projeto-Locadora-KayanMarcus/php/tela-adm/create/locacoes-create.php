@@ -7,7 +7,7 @@ if (isset($_POST['submit'])) {
     $data_locacao = $_POST['data_locacao'];
     $data_devolucao = $_POST['data_devolucao'];
     $valor_diaria = $_POST['valor_diaria'];
-    $valor_final = $_POST['valor_final']; // Pode ser calculado ou inserido manualmente
+    $valor_final = $_POST['valor_final']; 
 
     // Verificar se o cliente existe
     $sqlVerificaCliente = "SELECT * FROM cliente WHERE cod_cliente = '$cod_cliente'";
@@ -52,7 +52,7 @@ if (isset($_POST['submit'])) {
     <a href="../tela-locacoes.php" class="btn">Voltar</a>
     <div class="login-container">
         <form action="" method="POST">
-            <!-- Ação vazia para enviar para o próprio arquivo -->
+
             <h1><i class="bi bi-plus-square"></i> Cadastro de Locação</h1>
             <hr>
             <label for="">Código do Veículo</label>

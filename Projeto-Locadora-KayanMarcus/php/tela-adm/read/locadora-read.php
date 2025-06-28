@@ -1,8 +1,8 @@
 <?php
-include_once('../../config.php'); // Certifique-se de que o arquivo de configuração está correto.
+include_once('../../config.php');
 
 if(isset($_GET['id'])) { // Verifica se o ID foi passado via GET
-    $cod_locadora = mysqli_real_escape_string($conexao, $_GET['id']); // Escapa o valor para evitar injeção SQL
+    $cod_locadora = mysqli_real_escape_string($conexao, $_GET['id']); 
     $sql = "
     SELECT 
         cod_locadora,
@@ -18,7 +18,7 @@ if(isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     $query = mysqli_query($conexao, $sql);
 
     if(mysqli_num_rows($query) > 0) {
-        $locadoraData = mysqli_fetch_assoc($query); // Obtém os dados da locadora como um array associativo
+        $locadoraData = mysqli_fetch_assoc($query);
     } else {
         die("Locadora não encontrada.");
     }

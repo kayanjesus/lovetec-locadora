@@ -1,8 +1,8 @@
 <?php 
-include_once('../../config.php'); // Certifique-se de que o arquivo de configuração está correto.
+include_once('../../config.php'); 
 
 if (isset($_GET['id'])) { // Verifica se o ID foi passado via GET
-    $cod_veiculo = mysqli_real_escape_string($conexao, $_GET['id']); // Escapa o valor para evitar injeção SQL
+    $cod_veiculo = mysqli_real_escape_string($conexao, $_GET['id']); 
 
     $sql = "
     SELECT 
@@ -21,7 +21,7 @@ if (isset($_GET['id'])) { // Verifica se o ID foi passado via GET
     $query = mysqli_query($conexao, $sql);
 
     if (mysqli_num_rows($query) > 0) {
-        $veiculoData = mysqli_fetch_assoc($query); // Obtém os dados do veículo como um array associativo
+        $veiculoData = mysqli_fetch_assoc($query); 
     } else {
         die("Veículo não encontrado.");
     }

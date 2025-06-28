@@ -1,10 +1,12 @@
--- Criação do banco de dados
+-- Banco de dados Projeto Locadora. ALunos: Kayan e Marcus. BD II e PW II Desenvolvimento de Sistemas Noite.
+
+-- Criação do banco de dados da nossa locadora
 CREATE DATABASE locadora;
 USE locadora;
 
--- DROP DATABASE locadora;
+-- DROP DATABASE locadora;(caso queira apagar depois)
 
--- Tabela Locadora (corrigida)
+-- Tabela Locadora 
 CREATE TABLE Locadora (
     cod_locadora INT PRIMARY KEY auto_increment,
     nome VARCHAR(100) NOT NULL,
@@ -80,10 +82,27 @@ CREATE TABLE locacao (
 
 SHOW TABLES;
 
-SELECT * FROM locadora;
+-- Por favor criar pelo menos 2 cadastros na tela de cadastro para poder acessar a tela de usuario onde o nivel = 1(por padrão)
+-- , e criar um cadastro para acessar a tela de adm onde o nivel vai ser transformado em 2.
 
+-- Transforma o usuario com codigo 1 em um adm do sistema, por meio do campo nivel(Usar apenas caso queira ver as telas de adm).
+UPDATE usuario SET nivel = 2 WHERE cod_usuario = 1; 
+
+-- Comando apenas caso queira checar os clientes cadastrados no sistema por aqui.
+SELECT * FROM cliente;
+
+-- Insere já um cadastro de uma locadora para fazer os inserts dos veiculos depois.
 INSERT INTO Locadora (nome, cnpj, endereco, ddd, telefone) 
-VALUES ('Locadora Teste', '12345678901234', 'Endereço Exemplo', 11, '987654321');
+VALUES ('Locadora LOVETEC', '12345678901234', 'JD ANGELA', 11, '987654321');
 
-
-UPDATE usuario SET nivel = 2 WHERE cod_usuario = 1;
+-- Insere varios veiculos para abastecer bem o sistema. (São poucos mas podem ser inseridos mais por meio do adm)
+INSERT INTO veiculo (cod_veiculo, cod_locadora, nome, placa, valor_diaria, ano_fabricacao, cor, modelo) 
+VALUES 
+(1, 2, 'Chevrolet Onix', 'ABC1234', 120.00, 2024, 'Branco', 'Onix Joy'),
+(2, 2, 'Fiat Argo', 'DEF5678', 110.00, 2024, 'Branco', 'Argo Drive'),
+(3, 2, 'Ford Ka', 'GHI9101', 105.00, 2024, 'Branco', 'Ka SE'),
+(4, 2, 'Hyundai HB20', 'JKL1122', 130.00, 2024, 'Branco', 'HB20 Comfort Plus'),
+(5, 2, 'Honda Fit', 'MNO3344', 140.00, 2024, 'Branco', 'Fit LX'),
+(6, 2, 'Chevrolet Prisma', 'PQR5566', 125.00, 2024, 'Branco', 'Prisma Joy'),
+(7, 2, 'Renault Kwid', 'STU7788', 95.00, 2024, 'Branco', 'Kwid Life'),
+(8, 2, 'Volkswagen Gol', 'VWX9900', 100.00, 2024, 'Branco', 'Gol 1.0');

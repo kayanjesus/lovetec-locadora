@@ -10,17 +10,17 @@ if ((!isset($_SESSION['email']) == true) and (!isset($_SESSION['senha']) == true
 }
 $logado = $_SESSION['email'];
 
-// Inclui a conexão com o banco de dados
+
 include_once('../../config.php');
 
-// Verifica se a conexão foi estabelecida
+
 if (!isset($conexao)) {
     die("Erro: Conexão com o banco de dados não foi estabelecida.");
 }
 
-// Verifica se o parâmetro de exclusão foi passado
+
 if (isset($_POST['delete_veiculo'])) {
-    // Obtém o ID do veículo a ser excluído
+   
     $cod_veiculo = $_POST['delete_veiculo'];
 
     // Prepara e executa a exclusão no banco de dados
